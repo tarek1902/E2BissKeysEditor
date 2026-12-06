@@ -3,13 +3,13 @@
  # # 
 cd /tmp
 set -e 
-wget "https://raw.githubusercontent.com/tarekzoka/MY-STORE/main/Tarek-panel.tar.gz"
+wget "https://raw.githubusercontent.com/tarek1902/E2BissKeysEditor/main/E2BissKeysEditor.tar.gz"
 wait
-tar -xzf Tarek-panel.tar.gz  -C /
+tar -xzf E2BissKeysEditor.tar.gz  -C /
 wait
 cd ..
 set +e
-rm -f /tmp/Tarek-panel.tar.gz
+rm -f /tmp/E2BissKeysEditor.tar.gz
 echo "   UPLOADED BY  >>>>   TAREKHANFY "   
 sleep 4;                                                                                                                  
 echo ". >>>>         RESTARING     <<<<"
